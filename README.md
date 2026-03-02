@@ -12,3 +12,6 @@ See meeting dial-in numbers: https://meet.jit.si/static/dialInInfo.html?room=IMA
 
 
 If also dialing-in through a room phone, join without connecting to audio: https://meet.jit.si/IMAT#config.startSilent=true
+
+
+Dial-in: +1.512.647.1431 PIN: 1394 7464 50#
